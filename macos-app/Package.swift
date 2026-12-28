@@ -19,7 +19,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/swhitty/FlyingFox.git",
-            exact: "0.28.0"
+            exact: "0.29.0"
         ),
     ],
     targets: [
