@@ -21,10 +21,10 @@
     "profile": "tsx scripts/build-profile.ts"
   },
   "dependencies": {
-    "@elgato/streamdeck": "^3.0.8"
+    "@elgato/streamdeck": "^3.0.9"
   },
   "devDependencies": {
-    "@elgato/cli": "^1.10.7",
+    "@elgato/cli": "^1.10.8",
     "@elgato/prettier-config": "^0.3.3",
     "@eslint/js": "^10.0.1",
     "@phosphor-icons/core": "^2.1.1",
@@ -37,11 +37,11 @@
     "eslint": "^10.17.0",
     "fflate": "^0.8.4",
     "prettier": "^3.10.3",
-    "rollup": "^4.71.0",
+    "rollup": "^4.71.1",
     "tslib": "^2.9.1",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0",
+    "typescript-eslint": "^8.76.0",
     "uuid": "^14.0.3"
   },
   "license": "MIT"
